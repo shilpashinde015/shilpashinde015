@@ -9,6 +9,26 @@ Passionate about process improvement, data analysis, automation, and cross-funct
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shilpa-anant-shinde-950b3a425/)
 
+
+## 🚀 Featured Projects
+
+### 🤖 GitHub Code Navigator MCP
+- Developed a custom MCP server using Python and FastMCP.
+- Integrated GitHub REST APIs with read-only repository access.
+- Configured Claude Desktop for AI-assisted code understanding.
+- Enabled source code retrieval and workflow analysis.
+
+### 🛍️ Saree Boutique by Vaishali
+- Developing an e-commerce platform using Next.js and TypeScript.
+- Integrated Supabase authentication and database services.
+- Implemented owner-only product and inventory management.
+
+### ⚙️ GitHub Profile Automation
+- Developed a scheduled GitHub Actions workflow using Python.
+- Automated language detection across public and private repositories.
+- Generated dynamic SVG cards using GitHub REST APIs.
+- Configured fine-grained authentication and secure repository secrets.
+
 ## 💻 Languages Used
 
 ![Languages Used](./languages.svg)
