@@ -12,7 +12,6 @@ Passionate about process improvement, data analysis, automation, and cross-funct
 ## 💻 Languages Used
 
 ![Languages Used](./languages.svg)
-
 ## 🛠️ Tech Stack
 
 ### Programming & Frameworks
