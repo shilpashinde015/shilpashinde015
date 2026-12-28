@@ -12,6 +12,7 @@ Looking for a new opportunity | QA | Business Analyst | Administrative & Program
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shilpashinde015&theme=dark&layout=compact&langs_count=10)
 [![GitHub Streak](https://streak-stats.demolab.com?user=shilpashinde015&theme=dark&hide_border=false)](https://git.io/streak-stats)
 ![](https://streak-stats.demolab.com/?user=shilpashinde015&theme=dark&hide_border=false)<br/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shilpashinde015&show_icons=true&theme=dark)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=shilpashinde015&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
