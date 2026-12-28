@@ -9,9 +9,6 @@ Passionate about process improvement, data analysis, automation, and cross-funct
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shilpa-anant-shinde-950b3a425/)
 
-## 💻 Languages Used
-
-![Languages Used](./languages.svg)
 
 ## 🛠️ Tech Stack
 
