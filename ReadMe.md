@@ -1,4 +1,3 @@
-
 # 💫 About Me
 
 Looking for new opportunities in QA, Business Analysis, Administrative Coordination, and Program Coordination.
@@ -29,6 +28,39 @@ Passionate about process improvement, data analysis, automation, and cross-funct
 - Generated dynamic SVG cards using GitHub REST APIs.
 - Configured fine-grained authentication and secure repository secrets.
 
+## 🧪 QA Automation Projects
+
+### 🌲 Cypress Course Creation Tests
+- Automated a course creation workflow end to end using Cypress and JavaScript.
+- Built custom commands, fixture-based login data, and file upload steps.
+- Configured Mochawesome reporting and a GitHub Actions workflow.
+
+### 🐍 [Python Selenium Tests](https://github.com/shilpashinde015/TestPythonSelenium)
+- Automated page title and login tests using Selenium WebDriver and pytest.
+- Applied the Page Object Model and Excel-driven test data.
+- Added logging, screenshots, and Allure annotations.
+
+### ☕ [Xero Selenium Framework](https://github.com/shilpashinde015/XeroTesting)
+- Built an Excel-driven test framework using Java and Selenium WebDriver.
+- Covered login, password recovery, signup, and navigation scenarios.
+- Integrated Apache POI and ExtentReports.
+
+## 🌍 Web and Android Projects
+
+### 🍽️ [Restaurant Menu App](https://github.com/shilpashinde015/RestaurantApp)
+- Developed a Flask web app for managing restaurants and menus.
+- Modeled data with SQLAlchemy and SQLite.
+- Added JSON endpoints for restaurant and menu data.
+
+### 📦 [Inventory App](https://github.com/shilpashinde015/InventoryApp)
+- Built an Android inventory tracking project in Java.
+- Designed a SQLite database with a custom ContentProvider.
+- Created product list, detail, and editor screens.
+
+### 🎵 [Music Catalog App](https://github.com/shilpashinde015/MyMusicPlayer)
+- Created an Android app for browsing Hindi and English songs.
+- Displayed song and artist details with a custom list adapter.
+
 ## 💻 Languages Used
 
 ![Languages Used](./languages.svg)
@@ -37,6 +69,10 @@ Passionate about process improvement, data analysis, automation, and cross-funct
 ### Programming & Frameworks
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Android](https://img.shields.io/badge/Android-%233DDC84.svg?style=for-the-badge&logo=android&logoColor=white)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/flask-%23000000.svg?style=for-the-badge&logo=flask&logoColor=white)
 
@@ -45,6 +81,7 @@ Passionate about process improvement, data analysis, automation, and cross-funct
 ![Selenium](https://img.shields.io/badge/Selenium-%2343B02A.svg?style=for-the-badge&logo=selenium&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-%23E5E5E5.svg?style=for-the-badge&logo=cypress&logoColor=058a5e)
+![pytest](https://img.shields.io/badge/pytest-%230A9EDC.svg?style=for-the-badge&logo=pytest&logoColor=white)
 ![Jasmine](https://img.shields.io/badge/Jasmine-%238A4182.svg?style=for-the-badge&logo=jasmine&logoColor=white)
 ![Mocha](https://img.shields.io/badge/Mocha-%238D6748.svg?style=for-the-badge&logo=mocha&logoColor=white)
 
