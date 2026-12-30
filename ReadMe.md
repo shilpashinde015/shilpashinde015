@@ -12,10 +12,10 @@ Passionate about process improvement, data analysis, automation, and cross-funct
 ## 🚀 Featured Projects
 
 ### 🔐 TrustVault USA (Proof of Concept)
-- Built a privacy-first digital document wallet prototype using Next.js, React, TypeScript, and Tailwind CSS.
-- Designed a consent-driven retrieval workflow with a local API, using only fictional sample records.
-- Added wallet viewing, removal, JSON export, session activity tracking, and privacy controls.
-- Wrote automated API validation and feature-isolation tests with the Node.js test runner.
+- Developed a digital document exchange platform using Next.js, React, TypeScript, and Tailwind CSS.
+- Implemented synthetic credential retrieval, consent management, selective document sharing, verification reports, and privacy controls.
+- Designed a scalable unified API architecture for future authorized government integrations, education verification, AI-assisted identity matching, and encrypted document storage.
+- Established a 14-module development roadmap and validated the prototype through 25 automated tests, keeping sensitive-data integrations disabled pending authorization and security review.
 
 *Independent synthetic-data demo, not affiliated with any government agency.*
 
