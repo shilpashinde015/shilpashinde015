@@ -11,6 +11,14 @@ Passionate about process improvement, data analysis, automation, and cross-funct
 
 ## 🚀 Featured Projects
 
+### 🔐 TrustVault USA (Proof of Concept)
+- Built a privacy-first digital document wallet prototype using Next.js, React, TypeScript, and Tailwind CSS.
+- Designed a consent-driven retrieval workflow with a local API, using only fictional sample records.
+- Added wallet viewing, removal, JSON export, session activity tracking, and privacy controls.
+- Wrote automated API validation and feature-isolation tests with the Node.js test runner.
+
+*Independent synthetic-data demo, not affiliated with any government agency.*
+
 ### 🤖 GitHub Code Navigator MCP
 - Developed a custom MCP server using Python and FastMCP.
 - Integrated GitHub REST APIs with read-only repository access.
