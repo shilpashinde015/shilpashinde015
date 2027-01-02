@@ -12,6 +12,9 @@ Passionate about process improvement, data analysis, automation, and cross-funct
 ## 🚀 Featured Projects
 
 ### 🔐 TrustVault USA (Proof of Concept)
+TrustVault USA is a Next.js and TypeScript proof of concept exploring a unified, consent-driven way to retrieve, organize, and eventually share digital credentials from authorized issuers. It demonstrates a document exchange workflow for the United States without relying on live government databases or collecting real personal information.
+
+
 - Developed a digital document exchange platform using Next.js, React, TypeScript, and Tailwind CSS.
 - Implemented synthetic credential retrieval, consent management, selective document sharing, verification reports, and privacy controls.
 - Designed a scalable unified API architecture for future authorized government integrations, education verification, AI-assisted identity matching, and encrypted document storage.
